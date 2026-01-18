@@ -13,22 +13,22 @@ Antes de generar cualquier versión final, abre tu terminal en la carpeta del pr
 
 ## 2. Despliegue en Android 
 Para crear el instalador para móviles Android:
-* **Comando:** `flutter build apk --release`
-* **¿Dónde está el archivo?:** En la carpeta `build/app/outputs/flutter-apk/app-release.apk`.
+- **Comando:** `flutter build apk --release`
+- **¿Dónde está el archivo?:** En la carpeta `build/app/outputs/flutter-apk/app-release.apk`.
 
 ---
 
 ## 3. Despliegue en iOS 
 Para esto necesitas obligatoriamente un ordenador **Mac con Xcode** instalado:
-* **Comando:** `flutter build ipa`
-* **¿Dónde está el archivo?:** Se guarda en `build/ios/archive/` listo para subir a la App Store.
+- **Comando:** `flutter build ipa`
+- **¿Dónde está el archivo?:** Se guarda en `build/ios/archive/` listo para subir a la App Store.
 
 ---
 
 ## 4. Despliegue en Web
 Para que la app funcione como una página web en cualquier navegador:
-* **Comando:** `flutter build web`
-* **¿Dónde está el archivo?:** Todo el contenido necesario está en la carpeta `build/web`.
+- **Comando:** `flutter build web`
+- **¿Dónde está el archivo?:** Todo el contenido necesario está en la carpeta `build/web`.
 
 
 
@@ -38,21 +38,22 @@ Para que la app funcione como una página web en cualquier navegador:
 Si quieres usar la app como un programa de ordenador nativo, usa el comando según tu sistema:
 
 ### Windows
-* **Comando:** `flutter build windows`
-* **¿Dónde está el archivo?:** Busca el archivo **.exe** en `build/windows/runner/Release`.
+- **Comando:** `flutter build windows`
+- **¿Dónde está el archivo?:** Busca el archivo **.exe** en `build/windows/runner/Release`.
 
 ### Linux
-* **Comando:** `flutter build linux`
-* **¿Dónde está el archivo?:** Los archivos están en `build/linux/x64/release/bundle/`.
+- **Comando:** `flutter build linux`
+- **¿Dónde está el archivo?:** Los archivos están en `build/linux/x64/release/bundle/`.
 
 ### macOS
-* **Comando:** `flutter build macos`
-* **¿Dónde está el archivo?:** El archivo **.app** se genera en `build/macos/Build/Products/Release`.
+- **Comando:** `flutter build macos`
+- **¿Dónde está el archivo?:** El archivo **.app** se genera en `build/macos/Build/Products/Release`.
 
 ---
 
 ## 6. Soporte y Contacto
 Si tienes alguna duda durante el despliegue, contacta con la desarrolladora:
 
-* **Nombre:** Silvia García Bouza
-* **Email:** silvia.gar.bou.dev@gmail.com
+- **Nombre:** Silvia García Bouza
+- **Email:** silvia.gar.bou.dev@gmail.com
+- **Repositorio:** [GitHub](https://github.com/SilviaGarciaBouza)
