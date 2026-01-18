@@ -69,5 +69,6 @@ Sí, la aplicación no necesita internet para funcionar.
 ## 4. Contacto y Soporte 
 Si ya has leído las **Preguntas Frecuentes** y aún así tienes alguna duda, o si te aparecen problemas técnicos con la aplicación puedes contactarme:
 
+- **Nombre:** Silvia García Bouza
 - **Email:** silvia.gar.bou.dev@gmail.com
 - **Repositorio:** [GitHub](https://github.com/SilviaGarciaBouza)
