@@ -1,4 +1,4 @@
-# 🚀 T4_1 - Bar Order App: Guía de despliegue
+# T4_1 - Bar Order App: Guía de despliegue
 
 Esta guía detalla los pasos necesarios para compilar y desplegar la aplicación en todas las plataformas compatibles con Flutter.
 
