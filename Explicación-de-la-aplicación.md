@@ -3,23 +3,23 @@ Esta aplicación permite gestionar los pedidos de un bar, de manera que el perso
 
 ### Acciones más importantes:
 
-#### 2.1 Ver lista de pedidos 
+#### - Ver lista de pedidos 
 Al abrir la aplicación, aparece la pantalla principal, donde se ven todos los pedidos. 
 - Por cada pedido se muestra el número de mesa, cuántos productos contiene y el importe total.
 - **Acción**: Al pulsa el botón **"Nuevo pedido"** vas a la pantalla de "Crear Pedido".
 
-#### 2.2 Crear nuevo pedido 
+#### - Crear nuevo pedido 
 En la pantalla de "Crear Pedido" Puedes añadir un nuevo pedido cubriendo los datos:
 1. Introduce el **número de mesa** en el cuadro de texto.
 2. La aplicación validará que el número sea correcto (mayor a 0 y que no esté ya ocupada).
 3. Pulsa en **"Añadir productos"** para ir al catálogo de productos.
 
-#### 2.3 Selección de productos 
+#### - Selección de productos 
 En la pantalla de Añadir Productos se muestra una lista de productos:
 - Usa los desplegables para elegir la cantidad de cada producto (de 0 a 20).
 - Al terminar, pulsa **"Confirmar"** para añadir los productos al pedido, o **"Cancelar"** si quieres salir sin guardar los cambios.
 
-#### 2.4 Resumen del pedido 
+#### - Resumen del pedido 
 Antes de guardar el pedido puedes pulsar en el botón **"Ver resumen"**.
 - Aparecerá el pedido con sus detalles: los productos con sus cantidades y precios, además del precio final.
 - Puedes pulsar en **"Confirmar"** para volver a la vista de Crear Pedido, y desde ahí puedes volver a modificar algún dato, pulsar **"Confirmar"** para añadir el pedido a la lista inicial, o **"Cancelar"** si quieres salir sin guardar los cambios.
