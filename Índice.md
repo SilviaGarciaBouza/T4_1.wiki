@@ -1,5 +1,5 @@
 ## Índice
-1. [Explicación de la aplicación]()
+1. [Explicación de la aplicación](https://github.com/SilviaGarciaBouza/T4_1/wiki/Explicaci%C3%B3n-de-la-aplicaci%C3%B3n)
 2. [Explicación aplicación]()
    2.1 Acciones más importantes
         2.1.1 Ver lista de pedidos
