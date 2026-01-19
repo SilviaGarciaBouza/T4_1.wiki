@@ -1,6 +1,6 @@
 ## Índice
 1. [Explicación de la aplicación]()
-2. [Acciones más importantes]()
+2. [Explicación aplicación]()
    - 2.1 Ver lista de pedidos
    - 2.2 Crear un nuevo pedido
    - 2.3 Selección de productos
