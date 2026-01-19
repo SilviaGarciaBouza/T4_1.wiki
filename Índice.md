@@ -7,4 +7,4 @@
     * Selección de productos
     * Resumen del pedido
 2. [Preguntas Frecuentes](https://github.com/SilviaGarciaBouza/T4_1/wiki/Preguntas-Frecuentes)
-4. [Contacto y Soporte]()
+4. [Contacto y Soporte](https://github.com/SilviaGarciaBouza/T4_1/wiki/Contacto-y-soporte)
