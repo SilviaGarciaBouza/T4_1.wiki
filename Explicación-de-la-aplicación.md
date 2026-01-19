@@ -1,0 +1,2 @@
+## 1. Explicación de la aplicación
+Esta aplicación permite gestionar los pedidos de un bar, de manera que el personal pueda anotar qué pide cada mesa, ver el total acumulado y organizar el trabajo desde un dispositivo móvil.
