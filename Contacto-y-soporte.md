@@ -1,4 +1,6 @@
-### 3. Contacto y soporte
+# T4_1 - Bar Order App: Manual de Usuario
+
+## 3. Contacto y soporte
 Si has leído la [Preguntas Frecuentes](https://github.com/SilviaGarciaBouza/T4_1/wiki/Preguntas-Frecuentes) y aún así sigues teniendo alguna duda sobre la aplicación, contacta con la desarrolladora:
 
 * **Nombre**: Silvia García Bouza
