@@ -1,5 +1,3 @@
----
-
 ## 2. Acciones más importantes
 ### 2.1 Ver lista de pedidos 
 Al abrir la aplicación, aparece la pantalla principal, donde se ven todos los pedidos. 
