@@ -1,4 +1,4 @@
-## 3. Preguntas Frecuentes 
+## 2. Preguntas Frecuentes 
 
 **¿Qué pasa si me equivoco al poner el número de mesa?**
 Si el número no es válido o la mesa ya tiene un pedido, la aplicación te mostrará un aviso y no te dejará guardar el pedido hasta que lo cambies.
