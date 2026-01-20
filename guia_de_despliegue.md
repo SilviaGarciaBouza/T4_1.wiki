@@ -14,11 +14,11 @@
 
     2.4. [Despliegue en Escritorio](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#4-despliegue-en-escritorio)
 
-        2.4.1. [Windows](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#windows)
+        2.4.1. [Windows](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#-windows)
 
-        2.4.2. [Linux](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#linux)
+        2.4.2. [Linux](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#-linux)
 
-        2.4.3. [macOS](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#macos)
+        2.4.3. [macOS](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#-macos)
 
 3. [Soporte y Contacto](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#3-soporte-y-contacto)
 
