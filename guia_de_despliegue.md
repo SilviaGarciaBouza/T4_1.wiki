@@ -3,9 +3,9 @@
 **Índice**
 1. [Preparación del código](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#1-preparaci%C3%B3n-del-c%C3%B3digo)
 2. [Despliegue](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#2-despliegue)
-    2.1. [2.1. Despliegue en Android](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#1-despliegue-en-android)
-    2.2. [2.2. Despliegue en iOS](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#2-despliegue-en-ios)
-    2.3. [2.3. Despliegue en Web](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#3-despliegue-en-web)
+    2.1. [Despliegue en Android](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#1-despliegue-en-android)
+    2.2. [Despliegue en iOS](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#2-despliegue-en-ios)
+    2.3. [Despliegue en Web](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#3-despliegue-en-web)
     2.4. [2.4. Despliegue en Escritorio](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#4-despliegue-en-escritorio)
         2.4.1. [Windows](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#windows)
         2.4.2. [Linux](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#linux)
