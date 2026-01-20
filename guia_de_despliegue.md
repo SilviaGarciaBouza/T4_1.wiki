@@ -1,6 +1,16 @@
 # T4_1 - Bar Order App: Guía de despliegue
 
 **Índice**
+[1. Preparación del código](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#1-preparaci%C3%B3n-del-c%C3%B3digo)
+[2. Despliegue](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#2-despliegue)
+[1. Despliegue en Android](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#1-despliegue-en-android)
+[2. Despliegue en iOS](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#2-despliegue-en-ios)
+[3. Despliegue en Web](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#3-despliegue-en-web)
+[4. Despliegue en Escritorio](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#4-despliegue-en-escritorio)
+[Windows](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#windows)
+[Linux](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#linux)
+[macOS](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#macos)
+[3. Soporte y Contacto](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#3-soporte-y-contacto)
 
 En esta guía se detallan los pasos necesarios para compilar y desplegar la aplicación en las plataformas compatibles con Flutter.
 
