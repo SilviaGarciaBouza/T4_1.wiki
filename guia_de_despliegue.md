@@ -12,7 +12,7 @@
 
     2.3. [Despliegue en Web](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#3-despliegue-en-web)
 
-    2.4. [2.4. Despliegue en Escritorio](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#4-despliegue-en-escritorio)
+    2.4. [Despliegue en Escritorio](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#4-despliegue-en-escritorio)
 
         2.4.1. [Windows](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#windows)
 
