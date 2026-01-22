@@ -43,6 +43,11 @@ Antes de ponernos a compilar, hay que asegurarse de que el proyecto esté limpio
 
 Para Android tenemos dos opciones principales, dependiendo de si la vas a subir a Google Play Store o no:
 
+Primero firma la Aplicación:
+Genera el KeyStore con el comando `keytool -genkey -v -keystore ~/upload-keystore.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload`
+Configura key.properties con la ruta de la llave.
+Configura el archivo android/app/build.gradle para que lo aplique en el signingConfigs.
+
 * **Para instalarlo directamente (APK):** Es el archivo que puedes instalar directamente al móvil.
     * **Comando:** `flutter build apk --release`
     * **¿Dónde está?:** Lo tienes en `build/app/outputs/flutter-apk/app-release.apk`.
@@ -55,7 +60,8 @@ Para Android tenemos dos opciones principales, dependiendo de si la vas a subir 
 
 ## 3. Despliegue en IOS
 
-Se necesita un Mac con Xcode. 
+Se necesita un Mac con Xcode y una cuenta de Apple Developer.
+
 Los pasos son:
 
 1.  **Instalar dependencias:** Primero ve a la carpeta de iOS:
