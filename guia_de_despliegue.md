@@ -25,14 +25,17 @@ Antes de ponernos a compilar, hay que asegurarse de que el proyecto esté limpio
 1. **Limpiar archivos antiguos**: Borra restos de compilaciones que puedan dar conflicto.
    ```bash
    flutter clean
-``` 
+   ``` 
+
 2. **Descargar dependencias**: Para tener las librerías necesarias para funcionar.
    ```bash
    flutter pub get
-```
-3. **chequeo**: Para confirmar que tu ordenador tiene todo lo necesario (SDKs, simuladores, herramientas de compilación) configurado correctamente:
+   ```
+
+3. **Chequeo**: Para confirmar que tu ordenador tiene todo lo necesario (SDKs, simuladores, herramientas de compilación) configurado correctamente:
    ```bash
    flutter doctor
+   ```
 
 ---
 
