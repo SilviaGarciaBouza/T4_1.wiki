@@ -51,9 +51,11 @@ Configura el archivo android/app/build.gradle para que lo aplique en el signingC
 * **Para instalarlo directamente (APK):** Es el archivo que puedes instalar directamente al móvil.
     * **Comando:** `flutter build apk --release`
     * **¿Dónde está?:** Lo tienes en `build/app/outputs/flutter-apk/app-release.apk`.
+    * Puedes **instalar** en tu dispositivo esta aplicación aceptando la descarga desde fuentes desconocidas. 
 * **Para Google Play Store (AAB):** Este es el formato "optimizado" que te pide Google para subirlo a su tienda.
     * **Comando:** `flutter build aab --release`
     * **¿Dónde está?:** Se genera en `build/app/outputs/bundle/release/app-release.aab`.
+    * Sube esta Carpeta a **Google Play Store** y sigue los pasos que te va indicando para terminar el proceso. Se generarán diferentes APKs para instalar en los diferentes dispositivos.
 
 
 ---
@@ -72,7 +74,7 @@ Los pasos son:
     ```
 2.  **Generar el paquete:**
     ```bash
-    flutter build ipa
+    flutter build ipa --release
     ```
 3.  **¿Dónde está?:** El archivo se queda en `build/ios/archive/`. Desde ahí, Xcode te ayudará a subirlo a TestFlight o directamente a la App Store.
 
