@@ -84,8 +84,8 @@ Los pasos son:
 
 Flutter Web convierte nuestra app en una página web que puedes subir a cualquier servidor.
 
-* **Comando:** `flutter build web`
-* **¿Dónde está?:** En la carpeta `build/web`.
+* **Comando:** `flutter build web --release`
+* **¿Dónde está?:** En la carpeta `build/web --release`.
 * **Cómo usarlo:** Solo tienes que copiar el contenido de esa carpeta en tu hosting.
 
 ---
@@ -93,15 +93,15 @@ Flutter Web convierte nuestra app en una página web que puedes subir a cualquie
 ## 5. Despliegue en Escritorio
 
 ### 5.1. Windows
-* **Comando:** `flutter build windows`
+* **Comando:** `flutter build windows --release`
 * **Ruta:** El ejecutable **.exe** está en `build/windows/runner/Release/`.
 
 ### 5.2. Linux
-* **Comando:** `flutter build linux`
+* **Comando:** `flutter build linux --release`
 * **Ruta:** Los archivos están en `build/linux/x64/release/bundle/`.
 
 ### 5.3. macOS
-* **Comando:** `flutter build macos`
+* **Comando:** `flutter build macos --release`
 * **Ruta:** El archivo **.app** se genera en `build/macos/Build/Products/Release/`.
 
 ---
