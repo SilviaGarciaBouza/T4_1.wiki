@@ -8,6 +8,6 @@
 
 ## Home
 
-- [Índice](https://github.com/SilviaGarciaBouza/T4_1/wiki/%C3%8Dndice)
+- [Portada](https://github.com/SilviaGarciaBouza/T4_1/wiki/Portada)
 
 
