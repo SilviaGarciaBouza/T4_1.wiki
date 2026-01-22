@@ -34,6 +34,7 @@ Antes de ponernos a compilar, hay que asegurarse de que el proyecto esté limpio
    ```bash
    flutter doctor
 ```
+
 ---
 
 ## 2. Despliegue en Android
