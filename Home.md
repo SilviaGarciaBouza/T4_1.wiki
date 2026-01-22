@@ -10,6 +10,6 @@
 ---
 
 - Accede a la [Portada](https://github.com/SilviaGarciaBouza/T4_1/wiki/Portada) del **Manual de Usuario**.
-- Accede al []()
+- Accede a la [Guía de Despliegue](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue).
 
 
