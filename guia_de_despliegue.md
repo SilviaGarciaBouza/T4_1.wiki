@@ -33,7 +33,7 @@ Antes de ponernos a compilar, hay que asegurarse de que el proyecto esté limpio
 3. **chequeo**: Para confirmar que tu ordenador tiene todo lo necesario (SDKs, simuladores, herramientas de compilación) configurado correctamente:
    ```bash
    flutter doctor
-
+```
 ---
 
 ## 2. Despliegue en Android
