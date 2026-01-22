@@ -86,7 +86,9 @@ Flutter Web convierte nuestra app en una página web que puedes subir a cualquie
 
 * **Comando:** `flutter build web --release`
 * **¿Dónde está?:** En la carpeta `build/web --release`.
-* **Cómo usarlo:** Solo tienes que copiar el contenido de esa carpeta en tu hosting.
+* **Cómo usarlo:** Solo tienes que copiar el contenido de esa carpeta en tu hosting. 
+Por ejemplo para subirlo a **Vercel** inicia sesión registrándote con tu cuenta de **Github** (en la que está el proyecto) y sube la carpeta **build/web**.
+
 
 ---
 
@@ -102,7 +104,7 @@ Flutter Web convierte nuestra app en una página web que puedes subir a cualquie
 
 ### 5.3. macOS
 * **Comando:** `flutter build macos --release`
-* **Ruta:** El archivo **.app** se genera en `build/macos/Build/Products/Release/`.
+* **Ruta:** El archivo se genera en `build/macos/Build/Products/Release/`.
 
 ---
 
