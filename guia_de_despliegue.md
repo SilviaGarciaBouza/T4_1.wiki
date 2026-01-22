@@ -1,86 +1,105 @@
-# T4_1 - Bar Order App: Guía de despliegue
+# T4_1 - Bar Order App: Guía de Despliegue
 
-**Índice**
-
-1. [Preparación del código](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#1-preparaci%C3%B3n-del-c%C3%B3digo)
-
-2. [Despliegue](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#2-despliegue)
-
-    2.1. [Despliegue en Android](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#1-despliegue-en-android)
-
-    2.2. [Despliegue en iOS](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#2-despliegue-en-ios)
-
-    2.3. [Despliegue en Web](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#3-despliegue-en-web)
-
-    2.4. [Despliegue en Escritorio](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#4-despliegue-en-escritorio)
-
-        [2.4.1. Windows](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#241-windows)
-[2.4.2. Linux](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#242-linux)
-[2.4.3. macOS](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#243-macos)
-
-3. [Soporte y Contacto](https://github.com/SilviaGarciaBouza/T4_1/wiki/guia_de_despliegue#3-soporte-y-contacto)
-
-
-En esta guía se detallan los pasos necesarios para compilar y desplegar la aplicación en las plataformas compatibles con Flutter.
+En esta sección te explico cómo pasar el código de mi aplicación a tu dispositivo.
 
 ---
 
-## 1. Preparación del código
-Primero abre tu terminal en la carpeta del proyecto y ejecuta los aiguientes comandos:
-1. **Limpia archivos antiguos:** `flutter clean`
-2. **Actualiza librerías:** `flutter pub get`
+## Índice
+
+1. [Preparación previa](#1-preparación-previa)
+2. [Despliegue en Android](#2-despliegue-en-android)
+3. [Despliegue en iOS](#3-despliegue-en-ios)
+4. [Despliegue en Web](#4-despliegue-en-web)
+5. [Despliegue en Escritorio](#5-despliegue-en-escritorio)
+    * [5.1. Windows](#51-windows)
+    * [5.2. Linux](#52-linux)
+    * [5.3. macOS](#53-macos)
+6. [Soporte y Contacto](#6-soporte-y-contacto)
 
 ---
 
-## 2. Despliegue 
-Sigue los pasos que se describen a continuación, dependiendo del dispositivo en el que quieras desplegar la aplicación.
+## 1. Preparación previa 
 
---- 
+Antes de ponernos a compilar, hay que asegurarse de que el proyecto esté limpio. Para ello abre tu terminal en la carpeta del proyecto y lanza estos comandos:
 
-### 2.1. Despliegue en Android 
-Para crear el instalador para móviles Android:
-Ejecuta el **Comando:** `flutter build apk --release`
-Se creará el archivo en la carpeta `build/app/outputs/flutter-apk/app-release.apk`.
-En caso de que quieras subirlo a Google Play Store utiliza el comando `flutter build aab --release`.
-
----
-
-### 2.2. Despliegue en iOS 
-Para esto necesitas un ordenador **Mac con Xcode** instalado:
-Ejecuta el **Comando:** `flutter build ipa`
-Se creará el archivo en la carpeta Se guarda en `build/ios/archive/` listo para subir a la App Store.
+1. **Limpiar archivos antiguos**: Borra restos de compilaciones que puedan dar conflicto.
+   ```bash
+   flutter clean
+``` 
+2. **Descargar dependencias**: Para tener las librerías necesarias para funcionar.
+   ```bash
+   flutter pub get
+```
+3. **chequeo**: Para confirmar que tu ordenador tiene todo lo necesario (SDKs, simuladores, herramientas de compilación) configurado correctamente:
+   ```bash
+   flutter doctor
 
 ---
 
-### 2.3. Despliegue en Web
-Para que la app funcione como una página web en cualquier navegador:
-- **Comando:** `flutter build web`
-- **¿Dónde está el archivo?:** Todo el contenido necesario está en la carpeta `build/web`.
+## 2. Despliegue en Android
 
+Para Android tenemos dos opciones principales, dependiendo de si la vas a subir a Google Play Store o no:
+
+* **Para instalarlo directamente (APK):** Es el archivo que puedes instalar directamente al móvil.
+    * **Comando:** `flutter build apk --release`
+    * **¿Dónde está?:** Lo tienes en `build/app/outputs/flutter-apk/app-release.apk`.
+* **Para Google Play Store (AAB):** Este es el formato "optimizado" que te pide Google para subirlo a su tienda.
+    * **Comando:** `flutter build aab --release`
+    * **¿Dónde está?:** Se genera en `build/app/outputs/bundle/release/app-release.aab`.
 
 
 ---
 
-### 2.4. Despliegue en Escritorio
-Si quieres usar la app como un programa de ordenador nativo, usa el comando según tu sistema:
+## 3. Despliegue en IOS
 
-#### 2.4.1. Windows
-- **Comando:** `flutter build windows`
-- **¿Dónde está el archivo?:** Busca el archivo **.exe** en `build/windows/runner/Release`.
+Se necesita un Mac con Xcode. 
+Los pasos son:
 
-#### 2.4.2. Linux
-- **Comando:** `flutter build linux`
-- **¿Dónde está el archivo?:** Los archivos están en `build/linux/x64/release/bundle/`.
-
-#### 2.4.3. macOS
-- **Comando:** `flutter build macos`
-- **¿Dónde está el archivo?:** El archivo **.app** se genera en `build/macos/Build/Products/Release`.
+1.  **Instalar dependencias:** Primero ve a la carpeta de iOS:
+    ```bash
+    cd ios
+    pod install
+    cd ..
+    ```
+2.  **Generar el paquete:**
+    ```bash
+    flutter build ipa
+    ```
+3.  **¿Dónde está?:** El archivo se queda en `build/ios/archive/`. Desde ahí, Xcode te ayudará a subirlo a TestFlight o directamente a la App Store.
 
 ---
 
-## 3. Soporte y Contacto
-Si tienes alguna duda durante el despliegue, contacta con la desarrolladora:
+## 4. Despliegue en Web
 
-- **Nombre:** Silvia García Bouza
-- **Email:** silvia.gar.bou.dev@gmail.com
-- **Repositorio:** [GitHub](https://github.com/SilviaGarciaBouza)
+Flutter Web convierte nuestra app en una página web que puedes subir a cualquier servidor.
+
+* **Comando:** `flutter build web`
+* **¿Dónde está?:** En la carpeta `build/web`.
+* **Cómo usarlo:** Solo tienes que copiar el contenido de esa carpeta en tu hosting.
+
+---
+
+## 5. Despliegue en Escritorio
+
+### 5.1. Windows
+* **Comando:** `flutter build windows`
+* **Ruta:** El ejecutable **.exe** está en `build/windows/runner/Release/`.
+
+### 5.2. Linux
+* **Comando:** `flutter build linux`
+* **Ruta:** Los archivos están en `build/linux/x64/release/bundle/`.
+
+### 5.3. macOS
+* **Comando:** `flutter build macos`
+* **Ruta:** El archivo **.app** se genera en `build/macos/Build/Products/Release/`.
+
+---
+
+## 6. Soporte y Contacto
+
+Si necesitas ayuda con la aplicación contacta con la desarrolladora::
+
+* **Nombre:** Silvia García Bouza
+* **Email:** [silvia.gar.bou.dev@gmail.com](mailto:silvia.gar.bou.dev@gmail.com)
+* **GitHub:** [SilviaGarciaBouza](https://github.com/SilviaGarciaBouza)
+
