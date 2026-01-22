@@ -9,6 +9,7 @@
 
 ---
 
-- Accede a la [Portada](https://github.com/SilviaGarciaBouza/T4_1/wiki/Portada)
+- Accede a la [Portada](https://github.com/SilviaGarciaBouza/T4_1/wiki/Portada) del **Manual de Usuario**.
+- Accede al []()
 
 
