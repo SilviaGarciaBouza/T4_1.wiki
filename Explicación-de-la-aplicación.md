@@ -25,7 +25,7 @@ Antes de guardar el pedido puedes pulsar en el botón **"Ver resumen"**.
 - Aparecerá el pedido con sus detalles: los productos con sus cantidades y precios, además del precio final.
 - Puedes pulsar en **"Confirmar"** para volver a la vista de Crear Pedido, y desde ahí puedes volver a modificar algún dato, pulsar **"Confirmar"** para añadir el pedido a la lista inicial, o **"Cancelar"** si quieres salir sin guardar los cambios.
 
-| Lista de Pedidos| Crear Pedido | Selección Productos | Crear Pedido | Resumen Pedido |
+| Lista de Pedidos| Crear Pedido | Selección Productos | Detalle del pedido | Resumen Pedido |
 | :---: | :---: | :---: | :---: |:---: |
 | <img src="https://github.com/user-attachments/assets/17d9c168-d74e-4959-b9e2-21d354bc72d9" width="160"> |<img src="https://github.com/user-attachments/assets/fb2a250f-ca1a-4180-9100-69fceb314898" width="160">  | <img  src="https://github.com/user-attachments/assets/35660b4b-7433-49b1-8779-d9b47007bdef" width="160">|<img  src="https://github.com/user-attachments/assets/d695df22-3ede-41a2-a808-00a82141d8ed"  width="160"> |<img src="https://github.com/user-attachments/assets/05a5b7b5-04f8-46cb-8d02-926258f8b280" width="160"> |
 
