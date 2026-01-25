@@ -87,7 +87,7 @@ Flutter Web convierte nuestra app en una página web que puedes subir a cualquie
 * **Comando:** `flutter build web --release`
 * **¿Dónde está?:** En la carpeta `build/web --release`.
 * **Cómo usarlo:** Solo tienes que copiar el contenido de esa carpeta en tu hosting. 
-Por ejemplo para subirlo a **Vercel** inicia sesión registrándote con tu cuenta de **Github** (en la que está el proyecto) y sube la carpeta **build/web**.
+Por ejemplo, para subirlo a **Vercel**, inicia sesión registrándote con tu cuenta de **GitHub** (en la que está el proyecto) y selecciona tu repositorio. Para que funcione, en la configuración de Vercel indica que el "Framework Preset" es **Other**, el "Build Command" es `flutter build web --release` y el "Output Directory" es `build/web`.
 
 
 ---
