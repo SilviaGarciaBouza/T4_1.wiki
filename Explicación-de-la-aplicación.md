@@ -29,3 +29,20 @@ Antes de guardar el pedido puedes pulsar en el botón **"Ver resumen"**.
 | :---: | :---: | :---: | :---: |:---: |
 | <img src="https://github.com/user-attachments/assets/17d9c168-d74e-4959-b9e2-21d354bc72d9" width="160"> |<img src="https://github.com/user-attachments/assets/fb2a250f-ca1a-4180-9100-69fceb314898" width="160">  | <img  src="https://github.com/user-attachments/assets/35660b4b-7433-49b1-8779-d9b47007bdef" width="160">|<img  src="https://github.com/user-attachments/assets/d695df22-3ede-41a2-a808-00a82141d8ed"  width="160"> |<img src="https://github.com/user-attachments/assets/05a5b7b5-04f8-46cb-8d02-926258f8b280" width="160"> |
 
+---
+
+### Guía de elementos de navegación
+Los componentes que permiten la navegación en la aplicación son:
+
+| Elemento | Ubicación | Función |
+| :--- | :--- | :--- |
+| **Botón "Nuevo pedido"** | Lista de Pedidos | Inicia el flujo para crear un nuevo Pedido. |
+| **Campo "Nº de Mesa"** | Crear Pedido | Identifica la mesa del pedido. |
+| **Botón "Añadir productos"** | Crear Pedido | Navega hacia el catálogo de selección. |
+| **Selectores de Cantidad** | Selección Productos | Desplegables para elegir unidades (de 0 a 20). |
+| **Botón "Confirmar"** | Selección Productos | Guarda la selección y regresa al detalle. |
+| **Botón "Ver resumen"** | Crear Pedido | Muestra el desglose final antes de guardar. |
+| **Botón "Guardar pedido"** | Crear Pedido | Finaliza el proceso y añade el pedido en la lista de pedidos. |
+| **Botón "Volver"** | Resumen Pedido | Regresa a la pantalla anterior desde el resumen. |
+
+---
